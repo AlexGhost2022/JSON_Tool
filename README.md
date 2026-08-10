@@ -1,16 +1,15 @@
 ```markdown
 # 📋 JSON Formatter
 
-<div align="center">
+
 
 **Мощный веб-инструмент для форматирования, просмотра и анализа JSON**
 
-[![Go Version](https://img.shields.io/badge/Go-1.21+-00ADD8?style=flat-square&logo=go&logoColor=white)](https://golang.org/)
-[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+
 
 *Интерактивный tree view • Умное копирование • Подсветка типов*
 
-</div>
+
 
 ---
 
