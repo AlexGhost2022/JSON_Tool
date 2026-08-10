@@ -135,8 +135,8 @@ graph LR
 
 **Alex**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@AlexGhost2022](https://github.com/AlexGhost2022)
+- Email: ach3rnyschov@yandex.ru
 
 ---
 
